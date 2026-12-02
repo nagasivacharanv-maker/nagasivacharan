@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Naga Siva Charan Varikunta — Creative Media Student</title>
+<meta name="description" content="Portfolio of Naga Siva Charan Varikunta, a B.Sc. Gaming and Animation student at KL University exploring UI/UX design, graphic design, video editing and photography.">
+<meta name="theme-color" content="#EDE9E1">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="wire" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f2ee"/><stop offset=".42" stop-color="#9a968e"/><stop offset=".72" stop-color="#55514b"/><stop offset="1" stop-color="#c4c0b7"/></linearGradient></defs></svg>
+<a class="skip" href="#main">Skip to content</a>
+<div class="cord" aria-hidden="false">
+  <svg viewBox="0 0 44 300" aria-hidden="true"><path id="ropeT" class="rope"/><path id="ropeD" class="rope2"/></svg>
+  <span class="hint">Pull to<br>change theme</span>
+  <span class="tl" aria-live="polite"></span>
+  <button class="pull" type="button" aria-label="Switch between light and dark theme. Drag down to pull, or press to toggle."></button>
+</div>
+<header class="nav">
+  <a class="mark" href="#home" aria-label="Charan, home">Charan</a>
+  <button class="burger" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav id="menu" class="links" aria-label="Primary">
+    <a href="#home">Home</a><a href="#work">Work</a><a href="#ui-ux">UI/UX Design</a><a href="#graphic">Graphic Design</a><a href="#photography">Photography</a><a href="#video">Video Editing</a><a href="#story">My Story</a><a href="#contact">Contact</a>
+  </nav>
+  <p class="clock" aria-label="Local time"><span class="dot"></span><time id="clock">—</time></p>
+</header>
+
+<main id="main">
+<section id="home" class="hero">
+  <div class="hero-grid">
+    <div class="copy">
+      <p class="label">Creative media student</p>
+      <h1>Hi, I’m Charan.</h1>
+      <p class="im">I’m a</p>
+
+      <div class="nb" role="group" aria-roledescription="carousel" aria-label="What I do">
+        <div class="stack">
+          <i class="pg p3"></i><i class="pg p2"></i><i class="pg p1"></i>
+          <div class="sheet" tabindex="0" role="button" aria-label="Next profession">
+            <span class="rings" aria-hidden="true"></span>
+            <h2 class="job" aria-live="polite">UI/UX Designer</h2>
+            <span class="seq" aria-hidden="true">01 / 04</span>
+          </div>
+        </div>
+        <div class="nb-ctl">
+          <button class="pv" aria-label="Previous profession">←</button>
+          <button class="nx" aria-label="Next profession">→</button>
+        </div>
+      </div>
+
+      <div class="cta">
+        <a class="btn solid" href="#work">Explore My Work <span aria-hidden="true">↗</span></a>
+        <a class="btn" href="#contact">Get In Touch</a>
+      </div>
+    </div>
+
+    <figure class="portrait">
+      <img src="assets/portrait-cutout.webp" alt="Portrait of Charan Varikunta" width="1028" height="973" fetchpriority="high">
+      <button class="pill" aria-haspopup="dialog">My Creative Profile</button>
+    </figure>
+  </div>
+
+  <ul class="strip">
+    <li>Creative media student</li><li>Exploring design &amp; visual storytelling</li><li>Based in India</li>
+  </ul>
+</section>
+
+<dialog id="profile" aria-labelledby="pt">
+  <h2 id="pt">My Creative Profile</h2>
+  <p>B.Sc. Gaming and Animation, KL University. Currently exploring:</p>
+  <ul><li>UI/UX Design</li><li>Graphic Design</li><li>Video Editing</li><li>Digital Photography</li><li>Animation</li></ul>
+  <button class="btn solid close">Close</button>
+</dialog>
+
+<section id="work" class="wrap work">
+  <h2>Magic happens behind the doors.</h2>
+  <p class="sub">Choose a door to explore a creative discipline.</p>
+  <div class="hall">
+    <div class="doors">
+      <button class="door" id="video" data-room="video" style="--dc:#1c2a4a;--dl:#2b4070" aria-label="Enter Video Editing"><span class="fr"><span class="way"></span><span class="leaf"><span class="plq">Video<br>Editing</span><span class="enter">Click to enter</span><i class="hd"></i><i class="ky"></i></span></span></button>
+      <button class="door" id="ui-ux" data-room="ui-ux" style="--dc:#667a64;--dl:#7d9279" aria-label="Enter UI/UX Design"><span class="fr"><span class="way"></span><span class="leaf"><span class="plq">UI/UX<br>Design</span><span class="enter">Click to enter</span><i class="hd"></i><i class="ky"></i></span></span></button>
+      <button class="door" id="graphic" data-room="graphic" style="--dc:#97492a;--dl:#b25f38" aria-label="Enter Graphic Design"><span class="fr"><span class="way"></span><span class="leaf"><span class="plq">Graphic<br>Design</span><span class="enter">Click to enter</span><i class="hd"></i><i class="ky"></i></span></span></button>
+      <button class="door" id="photography" data-room="photography" style="--dc:#4b3448;--dl:#62465e" aria-label="Enter Photography"><span class="fr"><span class="way"></span><span class="leaf"><span class="plq">Photography</span><span class="enter">Click to enter</span><i class="hd"></i><i class="ky"></i></span></span></button>
+    </div>
+    <div class="base"></div>
+  </div>
+</section>
+
+<section id="story" class="wrap story">
+  <h2>My story.</h2>
+  <div class="prose">
+    <p>I’m a B.Sc. Gaming and Animation student at KL University with a growing interest in UI/UX design and visual communication.</p>
+    <p>My creative journey involves experimenting with typography, layouts, branding concepts, photography, image manipulation, and digital media.</p>
+    <p>Alongside traditional creative processes, I’m exploring AI-powered tools as creative assistants for brainstorming, ideation, and improving workflows.</p>
+  </div>
+</section>
+
+<section id="contact" class="wrap contact">
+  <h2>Have something in mind?<br><em>Let’s create.</em></h2>
+  <p>I’m always interested in connecting with creative people, exploring ideas, and discovering opportunities to learn and collaborate.</p>
+  <ul>
+    <li><a class="mail" href="mailto:nagasivacharanv@gmail.com">nagasivacharanv@gmail.com</a></li>
+    <li><a href="#" aria-disabled="true">LinkedIn</a></li><li><a href="#" aria-disabled="true">Behance</a></li><li><a href="#" aria-disabled="true">Instagram</a></li>
+  </ul>
+</section>
+</main>
+<div id="room" class="room" role="dialog" aria-modal="true" aria-label="Portfolio room"></div>
+<footer class="foot"><strong>Charan</strong><p>Designed with curiosity. Created with intention.</p><small>Copyright 2026</small></footer>
+<script src="js/script.js" defer></script>
+</body>
+</html>
